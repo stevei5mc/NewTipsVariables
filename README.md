@@ -19,7 +19,7 @@
 |/newtipsariables checkstatus|newtipsariables.admin.checkstate|检查插件状态|OP|
 ### **变量介绍文档**
 - **[基础变量](docs/Variables/base-variables.md)**
-- **[支持下列插件](docs/Variables/SupportPluginsVariables.md "点击查看变量文档")**
+- **[支持的插件变量](docs/Variables/SupportPluginsVariables.md "点击查看变量文档")**
 ### **配置文件文档**
 **[config.yml](./docs/config/config.md) [player.yml](./docs/config/player.md) [server.yml](./docs/config/server.md)**
 ## **使用方法**
