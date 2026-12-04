@@ -2,7 +2,7 @@
 #https://github.com/stevei5mc/NewTipsVariables/blob/main/README.md
 #https://gitee.com/stevei5mc/NewTipsVariables/blob/main/README.md
 #配置文件版本，勿动
-version: 2
+version: 3
 Device:
   OS:
     Android: "Android"
@@ -32,9 +32,9 @@ ping:
     medium: 80
     high: 120
   color:
-    low: "§c"
+    low: "§a"
     medium: "§e"
-    high: "§a"
+    high: "§c"
 HP:
   value:
     medium: 9
