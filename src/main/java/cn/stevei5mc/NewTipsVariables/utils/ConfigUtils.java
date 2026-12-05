@@ -77,9 +77,9 @@ public class ConfigUtils {
             if (version < 2) {
                 if (!config.exists("ping.color")) {
                     HashMap<String, String> pingColor = new HashMap<>();
-                    pingColor.put("low", config.getString("ping.low_color",  "§c"));
+                    pingColor.put("low", config.getString("ping.low_color",  "§a"));
                     pingColor.put("medium", config.getString("ping.medium_color", "§e"));
-                    pingColor.put("high", config.getString("ping.high_color", "§a"));
+                    pingColor.put("high", config.getString("ping.high_color", "§c"));
                     config.set("ping.color", pingColor);
                     config.getSection("ping").remove("low_color");
                     config.getSection("ping").remove("medium_color");
@@ -87,7 +87,7 @@ public class ConfigUtils {
                 }
                 if (!config.exists("ping.value")) {
                     HashMap<String, Integer> pingValue = new HashMap<>();
-                    pingValue.put("medium", config.getInt("ping.high_value", 80));
+                    pingValue.put("medium", config.getInt("ping.medium_value", 80));
                     pingValue.put("high", config.getInt("ping.high_value", 120));
                     config.set("ping.value", pingValue);
                     config.getSection("ping").remove("high_value");
