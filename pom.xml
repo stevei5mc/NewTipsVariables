@@ -27,7 +27,7 @@
         <dependency>
             <groupId>cn.nukkit</groupId>
             <artifactId>nukkit</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0-20261208.235704-1254</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
